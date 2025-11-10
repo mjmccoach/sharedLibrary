@@ -12,7 +12,7 @@ import java.io.Serializable;
 @Setter
 @ToString
 @AllArgsConstructor
-public class DeleteTrainerAuditEvent implements Serializable {
+public class DeactivateTrainerAuditEvent implements Serializable {
 
     @Serial
     private static final long serialVersionUID = 1L;
